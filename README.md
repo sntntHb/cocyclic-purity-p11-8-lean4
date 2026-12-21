@@ -1,6 +1,6 @@
 # Resolution of Problem 11.8 of Pandey & Pandey (2026): Cyclic Purity and Cocyclic Copurity
 
-[![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue)](https://lean-lang.org/) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![unsolved-science](https://img.shields.io/badge/unsolved--science-FORM--20821-purple)](https://github.com/Okidoki9903/unsolved-science)
+[![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue)](https://lean-lang.org/) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![unsolved-science PR #5008](https://img.shields.io/badge/unsolved--science-PR%20%235008-purple)](https://github.com/Okidoki9903/unsolved-science/pull/5008)
 
 ## Problem Statement
 
